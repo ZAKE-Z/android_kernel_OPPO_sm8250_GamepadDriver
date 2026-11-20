@@ -1,3 +1,5 @@
+适配官方原版coloros14，第三方rom如果使用原版应该也可以使用。
+
 driver from sm8750 linux kernel 6.6 to 4.19
 
 fork by https://github.com/youngguo18/android_kernel_OPPO_sm8250/tree/stock/13.1
