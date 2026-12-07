@@ -57,10 +57,10 @@ make -j"$(nproc --all)" O=out ARCH=arm64 \
 
 本次使用了仓库原有 AnyKernel 脚本和参数：脚本指定 `boot` 分区，关闭设备检查和模块安装，并调用 `vbmeta_disable_verification`；这些设置会影响刷入行为，请在使用前阅读 `anykernel/anykernel.sh`。
 
-本次产物另存为 `kona_young-Kernel-WiFi14-Gamepad-v2.zip`，大小 28,830,275 字节，SHA-256：
+本次产物另存为 `kona_young-Kernel-WiFi14-Gamepad.zip`，大小 28,830,275 字节，SHA-256：
 
 ```text
 3942880bc86071a15b90ce6b92412b05a96f8d68c886788ddba96ea069f06b3f
 ```
 
-ZIP 内 15 个文件已校验。用户反馈移植后 Wi-Fi 可以正常工作；长时间串流稳定性是否改善尚待验证，手柄功能的真机验证情况尚未确认。
+ZIP 内 15 个文件已校验。移植后 Wi-Fi 可以正常工作；长时间串流稳定性是否改善尚待验证，手柄功能的真机验证情况尚未确认。
